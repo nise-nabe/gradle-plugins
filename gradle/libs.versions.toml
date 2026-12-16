@@ -1,6 +1,6 @@
 [versions]
 idea-ext = "1.4.1"
-jackson = "2.23.0"
+jackson = "2.23.1"
 plugin-publish = "2.2.1"
 asciidoctor = "5.2.0"
 annotations = "26.1.0"
